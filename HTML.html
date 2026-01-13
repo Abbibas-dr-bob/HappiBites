@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happi Bites | We sell baked happiness</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="layout">
+
+<header class="top-bar">
+    <div class="logo-title">
+        <img src="logo.jpg" alt="Happi Bites Logo" class="logo">
+        <div>
+            <h1>Happi Bites</h1>
+            <p>We sell baked happiness</p>
+        </div>
+    </div>
+    <div>
+        📧 <a href="https://www.facebook.com/happibitess">Facebook</a> | 📞 0905-2423-853
+    </div>
+</header>
+
+<aside class="sidebar">
+    <button class="active" data-section="home">Home 🏠</button>
+    <button data-section="about">About Us 🔍</button>
+    <button data-section="products">Our Products 🍪</button>
+    <button data-section="facebook">From Our Facebook 📘</button>
+    <button data-section="contact">Contact Us 📞</button>
+    <button data-section="help">Help ❓</button>
+</aside>
+
+<main class="content">
+<!-- HOME PAGE -->
+<section id="home" class="section active home-section">
+
+    <div class="home-hero">
+        <h2>Happi Bites</h2>
+        <p class="tagline">
+            Freshly baked cookies & handcrafted drinks made to make your day a little sweeter ☕🍪
+        </p>
+    </div>
+
+    <div class="home-offer">
+        <h3>What We Offer</h3>
+
+        <div class="offer-grid">
+            <div class="offer-item">
+                <span class="icon">🍪</span>
+                <h4>Freshly Baked Cookies</h4>
+                <p>Soft, homemade cookies baked with love.</p>
+            </div>
+
+            <div class="offer-item">
+                <span class="icon">☕</span>
+                <h4>Handcrafted Coffee & Matcha</h4>
+                <p>Affordable café-style drinks made fresh for you.</p>
+            </div>
+
+            <div class="offer-item">
+                <span class="icon">🍓</span>
+                <h4>Refreshing Fruit Sodas</h4>
+                <p>Light, fruity, and perfect for any time of day.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="home-why">
+        <h3>Why Happi Bites</h3>
+        <p>
+            At Happi Bites, we believe good food brings joy.
+            Every cookie is baked fresh, and every drink is carefully
+            prepared to give you quality without the café price.
+        </p>
+    </div>
+
+</section>
+<!-- ABOUT US PAGE  -->
+<section id="about" class="section about-section">
+
+    <h2 class="about-title">Meet The People of Happi Bites</h2>
+
+    <div class="about-layout">
+
+        <img src="left-arrow.png" class="nav-arrow left" alt="Previous">
+
+        <div class="profile-table">
+            <img id="about-img" src="me.jfif" alt="Profile Image">
+
+            <div class="profile-info">
+                <h3 id="about-name">Justin C. Robosa</h3>
+                <p class="birthday" id="about-bday">🎂 Birthday: September 20 2006</p>
+                <p id="about-desc">
+                    Co-baker, soon to be web developer, and social media assistant manager of Happi Bites, bringing both delicious treats and a digital presence to our beloved bakery
+                </p>
+            </div>
+            <div class="about-story">
+                <p>
+                Happi Bites started as a small family passion for baking and sharing good food.
+                What began with homemade cookies quickly grew into a menu of comforting drinks
+                and sweet treats made for everyone.
+                </p>
+            </div>
+        </div>
+        
+
+        <img src="right-arrow.png" class="nav-arrow right" alt="Next">
+
+    </div>
+</section>
+<!-- PRODUCTS PAGE  -->
+<section id="products" class="section">
+
+    <h2>Our Products</h2>
+
+    <div class="product-grid">
+
+        <!-- COOKIES -->
+        <button class="product-card" style="background-image: url('cookies.jpg');">
+            <div class="product-overlay">
+                <h3>Cookies</h3>
+                <p>
+                    Chocoriginal, Red Velvet, Oats Delight,<br>
+                    Cookie S'more, Biscoff-kopi
+                </p>
+                <span class="price">₱50 / pc</span>
+            </div>
+        </button>
+
+        <!-- COFFEE & MATCHA -->
+        <button class="product-card" style="background-image: url('coffee.jfif');">
+            <div class="product-overlay">
+                <h3>Coffee & Matcha</h3>
+                <p>
+                    Americano, Café Latte, Spanish Latte,<br>
+                    Caramel Latte, Mocha Latte,<br><br>
+                    Matcha Latte, Strawberry Matcha,<br>
+                    Dirty Matcha
+                </p>
+            </div>
+        </button>
+
+        <!-- FRUIT SODAS -->
+        <button class="product-card" style="background-image: url('soda.jfif');">
+            <div class="product-overlay">
+                <h3>Fruit Sodas</h3>
+                <p>
+                    Strawberry, Passionfruit,<br>
+                    Green Apple, Blueberry,<br>
+                    Lychee
+                </p>
+            </div>
+        </button>
+
+    </div>
+
+</section>
+
+
+<section id="facebook" class="section">
+    <h2>From Our Facebook</h2>
+
+    <div class="fb-gallery">
+
+        <!-- Top row: 2 product images -->
+        <div class="fb-top-row">
+            <div class="fb-item">
+                <img src="product1.jpg" alt="Happi Bites Product 1">
+                <p>We sell freshly baked cookies for a delightful day or night.  Happiness in every bite.</p>
+            </div>
+
+            <div class="fb-item">
+                <img src="product2.jpg" alt="Happi Bites Product 2">
+                <p>You can find Happi Bites at food bazaars, most often around Quezon City Circle, City Hall, and nearby venues.</p>
+            </div>
+        </div>
+
+        <!-- Bottom row: special event image -->
+        <div class="fb-bottom-row">
+            <div class="fb-item special">
+                <img src="event.jpg" alt="Happi Bites Event">
+                <p>
+                    One of the highlights of Happi Bites for year 2025 is being included in 
+                    the POPQC List of Merchants for year 2025.<br> It is an organization for
+                    entrepreneurs who produced TaTak QC products and was formed by Quezon 
+                    City LGU - the SBCDPO.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Facebook Page: <a href="https://www.facebook.com/happibites">https://www.facebook.com/happibites</a></p>
+    <p>Phone: 0905-2423-853</p>
+</section>
+
+<section id="help" class="section">
+    <h2>Help & Support</h2>
+    <p>Use the menu on the left to navigate the website.</p>
+</section>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
